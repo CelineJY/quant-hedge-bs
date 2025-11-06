@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+outputs/
+data/*.txt
+data/*.csv
+!data/.gitkeep
